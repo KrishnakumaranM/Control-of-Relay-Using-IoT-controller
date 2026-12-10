@@ -40,8 +40,15 @@ In this Arduino  Relay Control Circuit we have used Arduino to control the relay
 ## PROGRAM:
 
 ## CIRCUIT DIAGRAM:
+<img width="1331" height="1117" alt="image" src="https://github.com/user-attachments/assets/fb8ac5ad-2883-4b94-ba39-88f13ad57d27" />
 
 ## OUTPUT:
+ON
+<img width="1003" height="490" alt="image" src="https://github.com/user-attachments/assets/9c977fa7-01f7-4b03-8a7e-31bdc1426f3d" />
+
+OFF
+<img width="1600" height="1013" alt="image" src="https://github.com/user-attachments/assets/10674c9e-c9a4-492c-9327-d259195e633f" />
+
 
 ## RESULT:
 
