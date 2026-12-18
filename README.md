@@ -1,4 +1,6 @@
 # Control-of-Relay-Using-IoT-controller
+# Name : M krishna kumaran
+# Reg no : 212224110033
 
 ##  AIM:
 To control the Relay using Arduino controller
